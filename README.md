@@ -154,3 +154,14 @@ npm run build
 ```
 
 构建产物位于 `dist` 目录。
+
+
+效果图：<img width="792" height="1369" alt="image" src="https://github.com/user-attachments/assets/75620ca2-800b-497f-920d-376278076755" />
+
+<img width="792" height="1325" alt="image" src="https://github.com/user-attachments/assets/6e9b0cae-4ddd-46fc-83ff-f81979246bc8" />
+
+<img width="792" height="1287" alt="image" src="https://github.com/user-attachments/assets/21962804-b33f-4735-9290-5233a0fef70b" />
+
+<img width="792" height="1325" alt="image" src="https://github.com/user-attachments/assets/92066bbf-f7d2-4f3a-99aa-58749fc345fe" />
+
+<img width="579" height="1226" alt="image" src="https://github.com/user-attachments/assets/18299653-325a-402c-84b2-f751dc32230e" />
